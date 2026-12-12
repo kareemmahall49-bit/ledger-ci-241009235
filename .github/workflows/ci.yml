@@ -1,0 +1,17 @@
+name: Ledger CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  ledger-ci-gate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Initialize CI
+        run: echo "Ledger CI pipeline initialized successfully"
